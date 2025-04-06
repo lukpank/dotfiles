@@ -7,7 +7,7 @@ local theme                    = {}
 
 theme.font                     = "Fira Code Nerd Font 10"
 theme.tasklist_disable_icon    = true
-theme.wibar_height             = 40
+theme.wibar_height             = 30
 
 theme.bg_normal                = "#293d38" -- hsl(165deg 20% 20%)
 theme.bg_focus                 = "#478575" -- hsl(165deg 30% 40%)
