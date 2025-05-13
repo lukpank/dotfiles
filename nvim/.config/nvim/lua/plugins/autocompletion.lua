@@ -74,5 +74,8 @@ return {
         { name = 'buffer' },
       },
     })
+    cmp.setup.filetype('lisp', {
+      sources = cmp.config.sources({ { name = 'nvlime' } })
+    })
   end,
 }
