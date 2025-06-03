@@ -1,4 +1,18 @@
 return {
+  {
+    "otavioschwanck/arrow.nvim",
+    dependencies = {
+      { "nvim-tree/nvim-web-devicons" },
+      -- or if using `mini.icons`
+      -- { "echasnovski/mini.icons" },
+    },
+    opts = {
+      show_icons = true,
+      leader_key = '-',        -- Recommended to be a single key
+      buffer_leader_key = '+', -- Per Buffer Mappings
+    }
+  },
+
   -- "gc" to comment visual regions/lines
   {
     'numToStr/Comment.nvim',
@@ -21,9 +35,9 @@ return {
   {
     'inkarkat/vim-ReplaceWithRegister',
     keys = {
-      { 'gp',  '<Plug>ReplaceWithRegisterOperator' },
-      { 'gpp', '<Plug>ReplaceWithRegisterLine' },
-      { 'gp',  '<Plug>ReplaceWithRegisterVisual',  mode = 'x' },
+      { '<leader>rp',  '<Plug>ReplaceWithRegisterOperator' },
+      { '<leader>rpp', '<Plug>ReplaceWithRegisterLine' },
+      { '<leader>rp',  '<Plug>ReplaceWithRegisterVisual',  mode = 'x' },
     },
   },
 
@@ -84,11 +98,4 @@ return {
     },
   },
 
-  {
-    'echasnovski/mini.nvim',
-    version = '*',
-    config = function()
-      require('mini.ai').setup()
-    end
-  },
 }

@@ -21,12 +21,6 @@ return {
     end,
   },
   {
-    "max397574/better-escape.nvim",
-    config = function(_, opts)
-      require("better_escape").setup(opts)
-    end,
-  },
-  {
     "folke/zen-mode.nvim",
     opts = {
       window = { width = 180 },
