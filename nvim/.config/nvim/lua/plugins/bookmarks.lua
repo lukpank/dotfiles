@@ -35,11 +35,11 @@ return {
         ui_select = { enable = false }, -- vim.ui.select() wrapper
       })
       -- === Suggested Keymaps: ===
-      vim.keymap.set("n", "<leader>'", ":Namu symbols<cr>", {
+      vim.keymap.set("n", "<leader>;", ":Namu symbols<cr>", {
         desc = "Jump to LSP symbol",
         silent = true,
       })
-      vim.keymap.set("n", "<leader>\\", ":Namu workspace<cr>", {
+      vim.keymap.set("n", "<leader>.", ":Namu workspace<cr>", {
         desc = "LSP Symbols - Workspace",
         silent = true,
       })
