@@ -12,6 +12,6 @@ return {
     },
   },
   keys = {
-    { "<leader>sp", "<cmd>:Telescope persisted<cr>", desc = "Search [P]ersisted" },
+    { "<leader>sP", "<cmd>:Telescope persisted<cr>", desc = "Search [P]ersisted" },
   },
 }

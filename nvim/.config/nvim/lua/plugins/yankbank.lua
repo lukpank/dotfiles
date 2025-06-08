@@ -7,6 +7,6 @@ return {
     })
   end,
   keys = {
-    { "<leader>b", "<cmd>YankBank<CR>", desc = "Yank[B]ank" },
+    { "<leader>yb", "<cmd>YankBank<CR>", desc = "Yank[B]ank" },
   },
 }

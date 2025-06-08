@@ -35,12 +35,6 @@ return {
     end,
   },
   {
-    -- Indentation guides (see `:help indent_blankline.txt`)
-    'lukas-reineke/indent-blankline.nvim',
-    main = "ibl",
-    opts = {},
-  },
-  {
     --- Create Color Code
     'uga-rosa/ccc.nvim',
     config = function(_, opts)
