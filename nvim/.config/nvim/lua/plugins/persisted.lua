@@ -11,7 +11,4 @@ return {
       { "/", exact = true },
     },
   },
-  keys = {
-    { "<leader>sP", "<cmd>:Telescope persisted<cr>", desc = "Search [P]ersisted" },
-  },
 }
