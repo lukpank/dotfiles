@@ -1,26 +1,45 @@
-# https://github.com/NTBBloodbath/sweetie.nvim/blob/master/extras/alacritty/sweetie_dark.toml
+# -----------------------------------------------------------------------------
+# Kanagawa Paper Ink
+# Upstream: https://github.com/thesimonho/kanagawa-paper.nvim/master/extras/alacritty/kanagawa-paper-ink.toml
+# URL: https://github.com/alacritty/alacritty
+# -----------------------------------------------------------------------------
 
-[colors]
 [colors.primary]
-foreground = "#fdfffd"
-background = "#2a2a3e"
+background = '#1F1F28'
+foreground = '#DCD7BA'
+
 [colors.cursor]
-cursor = "#75daff"
+cursor = '#c4b28a'
+text = '#1F1F28'
+
+[colors.selection]
+background = '#363646'
+foreground = '#9e9b93'
+
 [colors.normal]
-black = "#232331"
-red =  "#e87272"
-green =  "#91f582"
-yellow = "#f4b47c"
-blue = "#75daff"
-magenta = "#e9b5ff"
-cyan =  "#77f8e7"
-white = "#fdfffd"
+black = '#393836'
+red = '#c4746e'
+green = '#699469'
+yellow = '#c4b28a'
+blue = '#435965'
+magenta = '#a292a3'
+cyan = '#8ea49e'
+white = '#C8C093'
+
 [colors.bright]
-black = "#7e7e7e"
-red = "#e87272"
-green = "#91f582"
-yellow = "#f7e277"
-blue = "#75daff"
-magenta = "#c8b5ff"
-cyan = "#b5e9ff"
-white = "#eeffee"
+black = '#aca9a4'
+red = '#cc928e'
+green = '#72a072'
+yellow = '#d4c196'
+blue = '#698a9b'
+magenta = '#b4a7b5'
+cyan = '#96ada7'
+white = '#d5cd9d'
+
+[[colors.indexed_colors]]
+index = 16
+color = '#b6927b'
+
+[[colors.indexed_colors]]
+index = 17
+color = '#c4746e'

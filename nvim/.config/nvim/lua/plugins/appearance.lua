@@ -1,8 +1,8 @@
 return {
   {
-    "NTBBloodbath/sweetie.nvim",
+    'thesimonho/kanagawa-paper.nvim',
     config = function()
-      vim.cmd.colorscheme('sweetie')
+      vim.cmd.colorscheme('kanagawa-paper')
     end
   },
   {
