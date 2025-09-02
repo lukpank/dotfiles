@@ -40,7 +40,7 @@ return {
     config = true,
     cmd = 'BlameToggle',
     keys = {
-      { '<leader>gb', '<cmd>BlameToggle<cr>', desc = '[G]it [B]lame toggle' },
+      { '<leader>bt', '<cmd>BlameToggle<cr>', desc = 'Git [B]lame [T]oggle' },
     },
   },
 
