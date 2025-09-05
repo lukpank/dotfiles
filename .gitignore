@@ -9,3 +9,4 @@ lupan-wm/target
 __pycache__
 /dwm
 /st
+/vis/.config/vis/plugins/

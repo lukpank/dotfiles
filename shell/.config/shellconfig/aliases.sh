@@ -14,3 +14,11 @@ fi
 
 alias nocaps='setxkbmap pl -option ctrl:nocaps'
 alias fixdp='xrandr --output DP-0 --right-of DP-2'
+
+vf() {
+	if [ -z "$1" ]; then
+		vis $(fzf)
+	else
+		vis $(fzf -q $1)
+	fi
+}
