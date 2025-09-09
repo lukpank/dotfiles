@@ -12,12 +12,6 @@ end)()
 plug = require('plugins/vis-plug')
 
 local plugins = {
-	{
-		'scaramacai/vis-themes',
-		theme = true,
-		file = 'almostnord',
-		-- file = 'strange-morning',
-	},
 	{ 'https://gitlab.com/muhq/vis-lspc',   alias = 'lspc' },
 	{ 'lutobler/vis-commentary' },
 	{ 'https://repo.or.cz/vis-surround.git' },

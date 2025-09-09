@@ -1,45 +1,35 @@
-# -----------------------------------------------------------------------------
-# Kanagawa Paper Canvas
-# Upstream: https://github.com/thesimonho/kanagawa-paper.nvim/master/extras/alacritty/kanagawa-paper-canvas.toml
-# URL: https://github.com/alacritty/alacritty
-# -----------------------------------------------------------------------------
+# https://github.com/alacritty/alacritty-theme/blob/master/themes/night_owlish_light.toml
+
+# Colors (Night Owlish Light)
 
 [colors.primary]
-background = '#e1e1de'
-foreground = '#595b62'
-
-[colors.cursor]
-cursor = '#618bb6'
-text = '#e1e1de'
-
-[colors.selection]
-background = '#c4cbdc'
-foreground = '#858479'
+background = '#ffffff'
+foreground = '#403f53'
 
 [colors.normal]
-black = '#4c4c65'
-red = '#b35560'
-green = '#57786c'
-yellow = '#a67337'
-blue = '#719ac2'
-magenta = '#ac7085'
-cyan = '#526c79'
-white = '#858479'
+black = '#011627'
+red = '#d3423e'
+green = '#2aa298'
+yellow = '#daaa01'
+blue = '#4876d6'
+magenta = '#403f53'
+cyan = '#08916a'
+white = '#7a8181'
 
 [colors.bright]
-black = '#5c5c75'
-red = '#c75f6b'
-green = '#618679'
-yellow = '#b67e3d'
-blue = '#86aed7'
-magenta = '#b57e91'
-cyan = '#5d7a89'
-white = '#919084'
+black = '#7a8181'
+red = '#f76e6e'
+green = '#49d0c5'
+yellow = '#dac26b'
+blue = '#5ca7e4'
+magenta = '#697098'
+cyan = '#00c990'
+white = '#989fb1'
 
-[[colors.indexed_colors]]
-index = 16
-color = '#b8805e'
+[colors.cursor]
+cursor = '#403f53'
+text = '#fbfbfb'
 
-[[colors.indexed_colors]]
-index = 17
-color = '#b35560'
+[colors.selection]
+background = '#f2f2f2'
+text = '#403f53'
