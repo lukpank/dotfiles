@@ -107,4 +107,8 @@ mod4 + ctrl + shift + l
 mod4 + ctrl + shift + s
 	systemctl suspend
 
+# toggle light/dark theme
+mod4 + F6
+	~/bin/lupan-set-theme toggle
+
 # vim:ft=sxhkdrc
