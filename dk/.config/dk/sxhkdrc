@@ -7,7 +7,10 @@ mod4 + p
 
 # terminal
 mod4 + shift + Return
-	alacritty
+	st
+
+mod4 + ctrl + shift + Return
+	st-abduco-tabbed
 
 # screenshot and selection capture
 {_,mod4 + }@Print
@@ -109,6 +112,6 @@ mod4 + ctrl + shift + s
 
 # toggle light/dark theme
 mod4 + F6
-	~/bin/lupan-set-theme toggle
+	lupan-set-theme toggle
 
 # vim:ft=sxhkdrc
