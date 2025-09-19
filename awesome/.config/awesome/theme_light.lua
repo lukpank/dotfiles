@@ -9,26 +9,26 @@ theme.font                     = "Fira Code Nerd Font 10"
 theme.tasklist_disable_icon    = true
 theme.wibar_height             = 30
 
-theme.bg_normal                = "#293d38" -- hsl(165deg 20% 20%)
-theme.bg_focus                 = "#a9d6ca" -- hsl(165deg 35% 75%)
-theme.bg_urgent                = "#bc8f9b" -- hsl(345deg 25% 65%)
-theme.bg_minimize              = "#62847b" -- hsl(165deg 15% 45%)
+theme.bg_normal                = "#111c22" -- hsl(200 35% 10%)
+theme.bg_focus                 = "#d0e3fb" -- hsl(214 85% 90%)
+theme.bg_urgent                = "#f2d1a6" -- hsl(34 75% 80%)
+theme.bg_minimize              = "#8596ad" -- hsl(214 20% 60%)
 theme.bg_systray               = theme.bg_normal
-theme.tasklist_bg_focus        = "#8fbcb1" -- hsl(165deg 25% 65%)
+theme.tasklist_bg_focus        = "#a6c7f2" -- hsl(214 75% 80%)
 
-theme.fg_normal                = "#a9d6ca" -- hsl(165deg 35% 75%)"
-theme.fg_focus                 = "#363d3e"
-theme.fg_urgent                = "#e9f2f5"
-theme.fg_minimize              = "#4b5456"
-theme.taglist_fg_empty         = "#62847b" -- hsl(165deg 15% 45%)"
+theme.fg_normal                = "#a9bcd6" -- hsl(214 35% 75%)
+theme.fg_focus                 = "#454b54" -- hsl(214 10% 30%)
+theme.fg_urgent                = "#70675c" -- hsl(34 10% 40%)
+theme.fg_minimize              = "#70675c" -- hsl(34 10% 40%)
+theme.taglist_fg_empty         = theme.fg_minimize
 
 theme.useless_gap              = dpi(1)
 theme.border_width             = dpi(2)
-theme.border_normal            = "#bebebe"
-theme.border_focus             = "#ff7f50"
-theme.border_marked            = "#91231c"
+theme.border_normal            = theme.bg_minimize
+theme.border_focus             = "#df8c20" -- hsl(34 75% 50%)
+theme.border_marked            = "#2073df" -- hsl(214 75% 50%)
 
-theme.bg_wallpaper             = "#b0bec2"
+theme.bg_wallpaper             = theme.fg_normal
 
 theme.hotkeys_font             = theme.font
 theme.hotkeys_description_font = theme.font
