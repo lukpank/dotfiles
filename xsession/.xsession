@@ -30,6 +30,10 @@ xsetroot -cursor_name left_ptr
 
 picom -b -I 1 -O 1 -i 1 -e 1 --no-fading-openclose || compton -b --no-fading-openclose
 
+if which awesome > /dev/null; then
+    exec awesome
+fi
+
 if which dk > /dev/null; then
     for m in $(polybar --list-monitors | cut -d: -f1); do
 	MONITOR=$m polybar --reload bar &
@@ -41,10 +45,6 @@ fi
 if which dwm > /dev/null; then
     lupan-clock &
     exec dwm
-fi
-
-if which awesome > /dev/null; then
-    exec awesome
 fi
 
 if which xmonad > /dev/null && test -f ~/.config/xmonad/xmonad.hs; then
