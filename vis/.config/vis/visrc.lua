@@ -1,4 +1,5 @@
 require('vis')
+require('fast-jump')
 
 local plug = (function()
 	if not pcall(require, 'plugins/vis-plug') then
