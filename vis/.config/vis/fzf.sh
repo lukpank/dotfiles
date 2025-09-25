@@ -263,6 +263,7 @@ fi
 exec fzf --query "$3" \
 	--prompt "$prompt" \
 	--header-label "$label" \
+	--multi \
 	--ansi \
 	--delimiter : \
 	--ghost '    (Use alt-? for help)' \
