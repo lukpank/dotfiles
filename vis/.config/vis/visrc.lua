@@ -23,6 +23,10 @@ local plugins = {
 
 plug.init(plugins, true)
 
+vis.ftdetect.filetypes.go_ext = vis.ftdetect.filetypes.go
+vis.ftdetect.filetypes.go = nil
+plug.plugins.lspc.ls_map.go_ext = plug.plugins.lspc.ls_map.go
+
 vis.ftdetect.filetypes.templ = {
 	ext = { "%.templ$" },
 }
