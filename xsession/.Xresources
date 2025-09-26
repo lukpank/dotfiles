@@ -80,7 +80,7 @@ st.color13: #8f248f
 st.color14: #509595
 st.color15: #dbdff0
 #else
-st.background: #dae4f1
+st.background: #f2f2f3
 st.foreground: #1f212e
 st.cursorColor: #bf8040
 st.reverse-cursor: #1f212e

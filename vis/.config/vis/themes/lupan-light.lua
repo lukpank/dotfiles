@@ -1,6 +1,6 @@
 -- Eight-color scheme
 local lexers = vis.lexers
-lexers.STYLE_DEFAULT ='back:#dae4f1,fore:#1f212e'
+lexers.STYLE_DEFAULT ='back:#f2f2f3,#e0e5eb,fore:#1f212e'
 lexers.STYLE_NOTHING = ''
 lexers.STYLE_ATTRIBUTE = 'fore:#a1a3aa,bold'
 lexers.STYLE_CLASS = 'fore:yellow,bold'
@@ -21,7 +21,7 @@ lexers.STYLE_TAG = 'fore:#705943,bold'
 lexers.STYLE_TYPE = 'fore:#7461d1,bold'
 lexers.STYLE_VARIABLE = 'fore:#8c5eba,bold'
 lexers.STYLE_WHITESPACE = ''
-lexers.STYLE_EMBEDDED = 'back:#2d3353,bold'
+lexers.STYLE_EMBEDDED = 'back:#e0e5eb,bold'
 lexers.STYLE_IDENTIFIER = ''
 
 lexers.STYLE_LINENUMBER = ''
