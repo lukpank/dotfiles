@@ -29,5 +29,5 @@ ta() {
 }
 
 vf() {
-	fzf --bind 'enter:become:vis {}' -q "$1"
+	vis "+fzf-files auto-files '$1'"
 }
