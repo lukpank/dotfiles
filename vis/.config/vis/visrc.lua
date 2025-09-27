@@ -260,9 +260,9 @@ vis.events.subscribe(vis.events.INIT, function()
 	vis:map(vis.modes.NORMAL, ' K', close_prev_win)
 	vis:map(vis.modes.NORMAL, ' J', close_next_win)
 
-	vis:map(vis.modes.NORMAL, ' [', ':lspc-prev-diagnostic<Enter>')
-	vis:map(vis.modes.NORMAL, ' ]', ':lspc-next-diagnostic<Enter>')
-	vis:map(vis.modes.NORMAL, ' =', ':lspc-format<Enter>')
+	vis:map(vis.modes.NORMAL, ' [', '<vis-prompt-show>lspc-prev-diagnostic<Enter>')
+	vis:map(vis.modes.NORMAL, ' ]', '<vis-prompt-show>lspc-next-diagnostic<Enter>')
+	vis:map(vis.modes.NORMAL, ' =', '<vis-prompt-show>lspc-format<Enter>')
 
 	for num = 1, 9 do
 		vis:map(vis.modes.NORMAL, ' r' .. num, function() set_file_slot(num) end, 'set file slot ' .. num)
@@ -272,8 +272,8 @@ vis.events.subscribe(vis.events.INIT, function()
 			'open file slot ' .. num)
 	end
 
-	vis:map(vis.modes.NORMAL, ' s', ':fzf-files auto-search<Enter>', 'fzf: search')
-	vis:map(vis.modes.NORMAL, ' f', ':fzf-files auto-files<Enter>', 'fzf: files')
+	vis:map(vis.modes.NORMAL, ' s', '<vis-prompt-show>fzf-files auto-search<Enter>', 'fzf: search')
+	vis:map(vis.modes.NORMAL, ' f', '<vis-prompt-show>fzf-files auto-files<Enter>', 'fzf: files')
 
 	vis:map(vis.modes.NORMAL, ' /', function()
 		search(fzf_reload(ripgrep .. ' --with-filename {q} ' .. escape_and_quoted(vis.win.file.path)))
@@ -330,7 +330,7 @@ vis.events.subscribe(vis.events.INIT, function()
 		end)
 	end, 'fzf change directory')
 
-	vis:map(vis.modes.NORMAL, ' l', ':!lf<Enter>', 'lf file manager')
+	vis:map(vis.modes.NORMAL, ' l', '<vis-prompt-show>!lf<Enter>', 'lf file manager')
 
 	vis:map(vis.modes.NORMAL, ' L', function()
 		local path = vis.win.file.path
