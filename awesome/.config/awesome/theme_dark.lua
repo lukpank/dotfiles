@@ -22,6 +22,7 @@ theme.fg_urgent                = theme.bg_focus
 theme.fg_minimize              = theme.fg_normal
 theme.taglist_fg_empty         = "#454f54" -- hsl(200 10% 30%)
 
+theme.gap_single_client        = false
 theme.useless_gap              = dpi(1)
 theme.border_width             = dpi(2)
 theme.border_normal            = "#73848c" -- hsl(200 10% 50%)
