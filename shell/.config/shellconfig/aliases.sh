@@ -16,7 +16,17 @@ tn() {
 	if [ $# -eq 0 ]; then
 		tmux new
 	else
-		tmux new -s "$@"
+		tmux new -A -s "$@"
+	fi
+}
+
+tni() {
+	DIR=$(zoxide query -l | vis-menu -p 'Dir:' -l 10)
+	if [ -n "$DIR" ]; then
+		NAME=$(echo | vis-menu -p 'Session name:' $(basename $DIR))
+		if [ -n "$DIR" ]; then
+			tmux new -A -s "$NAME" -c "$DIR"
+		fi
 	fi
 }
 
@@ -25,6 +35,13 @@ ta() {
 		tmux attach
 	else
 		tmux attach -t "$@"
+	fi
+}
+
+tai() {
+	NAME=$(tmux ls | vis-menu -p 'Session:' -l 10 | cut -d: -f1)
+	if [ -n "$NAME" ]; then
+		tmux attach -t "$NAME"
 	fi
 }
 
