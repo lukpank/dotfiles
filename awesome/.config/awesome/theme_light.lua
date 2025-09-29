@@ -16,7 +16,7 @@ theme.bg_minimize              = "#8596ad" -- hsl(214 20% 60%)
 theme.bg_systray               = theme.bg_normal
 theme.tasklist_bg_focus        = "#a6c7f2" -- hsl(214 75% 80%)
 
-theme.fg_normal                = "#a9bcd6" -- hsl(214 35% 75%)
+theme.fg_normal                = "#8f9ca3" -- hsl(200 10% 60%)
 theme.fg_focus                 = "#454b54" -- hsl(214 10% 30%)
 theme.fg_urgent                = "#70675c" -- hsl(34 10% 40%)
 theme.fg_minimize              = "#70675c" -- hsl(34 10% 40%)
