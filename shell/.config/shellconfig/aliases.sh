@@ -46,5 +46,5 @@ tai() {
 }
 
 vf() {
-	vis "+fzf-files auto-files '$1'"
+	vis "+fzf-files auto-files $@"
 }
