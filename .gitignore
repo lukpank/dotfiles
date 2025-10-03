@@ -10,3 +10,4 @@ __pycache__
 /dwm
 /st
 /vis/.config/vis/plugins/
+/tools/.local/bin/
