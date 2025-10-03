@@ -1,44 +1,29 @@
 require('vis')
 require('fast-jump')
 
-local plug = (function()
-	if not pcall(require, 'plugins/vis-plug') then
-		os.execute('git clone --quiet https://github.com/erf/vis-plug ' ..
-			(os.getenv('XDG_CONFIG_HOME') or os.getenv('HOME') .. '/.config')
-			.. '/vis/plugins/vis-plug')
-	end
-	return require('plugins/vis-plug')
-end)()
-
-plug = require('plugins/vis-plug')
-
-local plugins = {
-	{ 'https://gitlab.com/muhq/vis-lspc',   alias = 'lspc' },
-	{ 'lutobler/vis-commentary' },
-	{ 'https://repo.or.cz/vis-surround.git' },
-	{ 'peaceant/vis-fzf-mru',               file = 'fzf-mru', alias = 'fzfmru' },
-	{ 'https://gitlab.com/muhq/vis-build' },
-	{ 'erf/vis-cursors' },
-}
-
-plug.init(plugins, true)
+local lspc = require('plugins/vis-lspc')
+require('plugins/vis-commentary')
+require('plugins/vis-surround')
+local fzfmru = require('plugins/vis-fzf-mru/fzf-mru')
+require('plugins/vis-build')
+require('plugins/vis-cursors')
 
 vis.ftdetect.filetypes.go_ext = vis.ftdetect.filetypes.go
 vis.ftdetect.filetypes.go = nil
-plug.plugins.lspc.ls_map.go_ext = plug.plugins.lspc.ls_map.go
+lspc.ls_map.go_ext = lspc.ls_map.go
 
 vis.ftdetect.filetypes.templ = {
 	ext = { "%.templ$" },
 }
 
-plug.plugins.lspc.message_level = 2
+lspc.message_level = 2
 
-plug.plugins.lspc.ls_map.templ = {
+lspc.ls_map.templ = {
 	name = 'templ-lsp',
 	cmd = 'templ lsp',
 }
 
-plug.plugins.fzfmru.fzfmru_history = 60
+fzfmru.fzfmru_history = 60
 
 local function open_file(file, cmd)
 	vis:command((cmd or 'o') .. ' ' .. file)
