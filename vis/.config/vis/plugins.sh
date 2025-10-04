@@ -54,7 +54,9 @@ for plugin in \
 	'https://repo.or.cz/vis-surround.git' \
 	'peaceant/vis-fzf-mru' \
 	'https://gitlab.com/muhq/vis-build' \
-	'erf/vis-cursors'; \
+	'erf/vis-cursors' \
+	'thimc/vis-colorizer' \
+	'https://gitea.lupan.pl/lupan/vis-pin-files.git'; \
 	do
 	action "$plugin"
 done
