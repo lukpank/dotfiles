@@ -18,6 +18,7 @@ if [ "$1" = list ]; then
 	case "$prompt" in
 	dir:*)
 		dir=${FZF_HEADER_LABEL#?}
+		fd -t d '' ~/src ~/dotfiles 2 -H -E '\.git' -E node_modules
 		zoxide query -l
 		echo $dir
 		exit

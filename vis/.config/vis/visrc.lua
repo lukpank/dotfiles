@@ -305,7 +305,7 @@ vis.events.subscribe(vis.events.INIT, function()
 	end, 'open file from current line in below window (with optional line and col)')
 
 	vis:map(vis.modes.NORMAL, ' c', function()
-		search('zoxide query -l | fzf', function(path)
+		search('( fd -t d "" ~/src ~/dotfiles -H -E "\\.git" -E node_modules ; zoxide query -l ) | fzf --scheme path', function(path)
 			vis:command('cd ' .. path)
 		end)
 	end, 'fzf change directory')
