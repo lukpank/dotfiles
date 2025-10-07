@@ -271,6 +271,7 @@ exec fzf --query "$3" \
 	--header-label "$label" \
 	--multi \
 	--ansi \
+	--scheme path \
 	--delimiter : \
 	--ghost '    (Use alt-? for help)' \
 	--bind "enter:transform($accept)" \
@@ -285,4 +286,5 @@ exec fzf --query "$3" \
 	--bind "alt-s:$key" \
 	--bind "alt-p:change-preview(sh $0 preview {1} {2})+toggle-preview" \
 	--bind "alt-u:change-preview-window(up|right)" \
-	--bind "alt-?:change-preview(echo '$HELP')+show-preview"
+	--bind "alt-?:change-preview(echo '$HELP')+show-preview" \
+	--bind "alt-enter:unbind(change,alt-enter)+enable-search+clear-query"
