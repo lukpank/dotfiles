@@ -56,6 +56,8 @@ for plugin in \
 	'https://gitlab.com/muhq/vis-build' \
 	'erf/vis-cursors' \
 	'thimc/vis-colorizer' \
+	'https://repo.or.cz/vis-quickfix.git' \
+	'https://repo.or.cz/vis-pairs.git' \
 	'https://gitea.lupan.pl/lupan/vis-pin-files.git'; \
 	do
 	action "$plugin"

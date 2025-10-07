@@ -8,6 +8,8 @@ local fzfmru = require('plugins/vis-fzf-mru/fzf-mru')
 require('plugins/vis-build')
 require('plugins/vis-cursors')
 require('plugins/vis-colorizer')
+require('plugins/vis-quickfix')
+require('plugins/vis-pairs')
 
 require('plugins/vis-pin-files')
 
