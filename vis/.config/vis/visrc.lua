@@ -9,9 +9,11 @@ require('plugins/vis-build')
 require('plugins/vis-cursors')
 require('plugins/vis-colorizer')
 local qf = require('plugins/vis-quickfix')
-require('plugins/vis-pairs')
+local pairs = require('plugins/vis-pairs')
 
 require('plugins/vis-pin-files')
+
+pairs.autopairs = false
 
 vis.ftdetect.filetypes.go_ext = vis.ftdetect.filetypes.go
 vis.ftdetect.filetypes.go = nil
