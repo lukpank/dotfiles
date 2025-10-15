@@ -13,7 +13,10 @@ if alias r > /dev/null; then
 	unalias r
 fi
 
-if which exa > /dev/null; then
+if which eza > /dev/null; then
+    alias ls='eza --icons'
+    alias tree='eza --tree --icons'
+elif which exa > /dev/null; then
     alias ls='exa --icons'
     alias tree='exa --tree --icons'
 fi
