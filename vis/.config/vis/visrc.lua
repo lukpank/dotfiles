@@ -23,11 +23,20 @@ vis.ftdetect.filetypes.templ = {
 	ext = { "%.templ$" },
 }
 
+vis.ftdetect.filetypes.odin = {
+	ext = { "%.odin$" },
+}
+
 lspc.message_level = 2
 
 lspc.ls_map.templ = {
 	name = 'templ-lsp',
 	cmd = 'templ lsp',
+}
+
+lspc.ls_map.odin = {
+	name = 'ols',
+	cmd = 'ols',
 }
 
 fzfmru.fzfmru_history = 60
