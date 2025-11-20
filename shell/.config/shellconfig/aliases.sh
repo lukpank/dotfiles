@@ -1,4 +1,4 @@
-alias v=vis
+alias v=nvim
 alias ll='ls -l'
 alias tl='tmux list-sessions'
 alias rgh='rg -.'
@@ -60,5 +60,5 @@ tai() {
 }
 
 vf() {
-	vis "+fzf-files auto-files $@"
+	nvim $(fzf --multi)
 }

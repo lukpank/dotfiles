@@ -48,4 +48,4 @@ install-lupan-clock:
 	stow -d ~/.local/stow lupan-clock
 
 install-other:
-	stow -Rv lazygit shell tmux vis xsession
+	stow -Rv lazygit shell tmux nvim vis xsession

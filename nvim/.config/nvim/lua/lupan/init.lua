@@ -1,5 +1,0 @@
-require("lupan.remap")
-require("lupan.lazy")
-require("lupan.options")
-require("lupan.autocmd")
-require('lazy').setup('plugins')
