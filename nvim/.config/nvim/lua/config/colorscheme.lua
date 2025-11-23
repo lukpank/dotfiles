@@ -17,10 +17,13 @@ function M.terminalbg()
 	end
 end
 
-function M.update_colorscheme()
-	vim.o.background = M.terminalbg()
-	if colorschemes then
-		vim.cmd.colorscheme(colorschemes[vim.o.background])
+function M.update_colorscheme(only_if_changed)
+	local next = M.terminalbg()
+	if not only_if_changed or next ~= vim.o.background then
+		vim.o.background = next
+		if colorschemes then
+			vim.cmd.colorscheme(colorschemes[next])
+		end
 	end
 end
 
@@ -42,7 +45,7 @@ local function watch(fname)
 		fname,
 		{},
 		vim.schedule_wrap(function(...)
-			M.update_colorscheme()
+			M.update_colorscheme(true)
 			w:stop()
 			watch(fname)
 		end)

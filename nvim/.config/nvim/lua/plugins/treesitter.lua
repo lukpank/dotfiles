@@ -1,12 +1,5 @@
 return {
-	"nvim-treesitter/nvim-treesitter",
-	branch = "master",
-	lazy = false,
-	build = ":TSUpdate",
 	main = "nvim-treesitter.configs",
-	dependencies = {
-		"nvim-treesitter/nvim-treesitter-textobjects",
-	},
 	opts = {
 		highlight = {
 			enable = true,

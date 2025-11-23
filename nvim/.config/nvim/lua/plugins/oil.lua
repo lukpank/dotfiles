@@ -1,8 +1,5 @@
 return {
-	"stevearc/oil.nvim",
-	opts = {},
-	lazy = false,
-	keys = {
-		{ "<leader>-", "<cmd>Oil<cr>", desc = "Oil file manager" },
-	},
+	init = function()
+		vim.keymap.set("n", "<leader>-", "<cmd>Oil<cr>", { desc = "Oil file manager" })
+	end,
 }
