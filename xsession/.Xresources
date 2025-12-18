@@ -58,48 +58,50 @@ XTerm.vt100.color15:        #ECEFF4
 
 st.font: FiraCode Nerd Font:size=10
 
+! gruvebox colors from https://github.com/morhetz/gruvbox-contrib/tree/master/deepin-terminal
+
 #ifdef THEME_DARK
 st.lightmode: 0
-st.background: #1f212e
-st.foreground: #9da0af
+st.background: #282828
+st.foreground: #d5c4a1
 st.cursorColor: #bf8040
 st.reverse-cursor: #1f212e
-st.color0: #1f212e
-st.color1: #862d2d
-st.color2: #3a783a
-st.color3: #707010
-st.color4: #345eb2
-st.color5: #cc66cc
-st.color6: #3a7878
-st.color7: #a1a3aa
-st.color8: #4d4d4d
-st.color9: #c27070
-st.color10: #40bf40
-st.color11: #acac53
-st.color12: #6b8ac7
-st.color13: #8f248f
-st.color14: #509595
-st.color15: #dbdff0
+st.color0: #282828
+st.color1: #cc241d
+st.color2: #98971a
+st.color3: #d79921
+st.color4: #458588
+st.color5: #b16286
+st.color6: #689d6a
+st.color7: #a89984
+st.color8: #928374
+st.color9: #fb4934
+st.color10: #b8bb26
+st.color11: #fabd2f
+st.color12: #83a598
+st.color13: #d3869b
+st.color14: #8ec07c
+st.color15: #ebdbb2
 #else
 st.lightmode: 1
-st.background: #f2f2f3
-st.foreground: #1f212e
+st.background: #fbf1c7
+st.foreground: #3c3836
 st.cursorColor: #bf8040
 st.reverse-cursor: #1f212e
-st.color0: #1f212e
-st.color1: #862d2d
-st.color2: #3a783a
-st.color3: #707010
-st.color4: #345eb2
-st.color5: #cc66cc
-st.color6: #3a7878
-st.color7: #a1a3aa
-st.color8: #73778c
-st.color9: #c27070
-st.color10: #40bf40
-st.color11: #acac53
-st.color12: #6b8ac7
-st.color13: #8f248f
-st.color14: #509595
-st.color15: #dae4f1
+st.color0: #282828
+st.color1: #cc241d
+st.color2: #98971a
+st.color3: #d79921
+st.color4: #458588
+st.color5: #b16286
+st.color6: #689d6a
+st.color7: #7c6f64
+st.color8: #928374
+st.color9: #9d0006
+st.color10: #79740e
+st.color11: #b57614
+st.color12: #076678
+st.color13: #8f3f71
+st.color14: #427b58
+st.color15: #3c3836
 #endif

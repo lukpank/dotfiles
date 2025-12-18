@@ -10,7 +10,7 @@ return {
 	},
 	init = function()
 		local cs = require("config.colorscheme")
-		cs.set_colorschemes("nightfox", "dayfox")
+		cs.set_colorschemes("gruvbox", "gruvbox")
 		cs.update_colorscheme()
 	end,
 }

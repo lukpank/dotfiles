@@ -6,6 +6,7 @@ local ok, paq = pcall(require, "paq")
 if ok then
 	paq({
 		"EdenEast/nightfox.nvim",
+		"ellisonleao/gruvbox.nvim",
 		"stevearc/conform.nvim",
 		"otavioschwanck/arrow.nvim",
 		"folke/flash.nvim",

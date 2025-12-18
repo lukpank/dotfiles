@@ -1,6 +1,7 @@
 vim.lsp.enable({
 	"clangd",
 	"gopls",
+	"templ-lsp",
 	"lua_ls",
 	"ols",
 	"typescript-language-server",

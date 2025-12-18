@@ -4,3 +4,7 @@ vim.keymap.set("n", "<M-j>", "<C-w>j")
 vim.keymap.set("n", "<M-l>", "<C-w>l")
 
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<cr>")
+vim.keymap.set("n", "<leader>k", "<cmd>cp<cr>")
+vim.keymap.set("n", "<leader>j", "<cmd>cn<cr>")
+vim.keymap.set("n", "<leader>x", "<cmd>copen<cr>")
+vim.keymap.set("n", "<leader>X", "<cmd>cclose<cr>")
