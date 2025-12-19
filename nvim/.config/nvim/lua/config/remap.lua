@@ -1,10 +1,16 @@
-vim.keymap.set("n", "<M-h>", "<C-w>h")
-vim.keymap.set("n", "<M-k>", "<C-w>k")
-vim.keymap.set("n", "<M-j>", "<C-w>j")
-vim.keymap.set("n", "<M-l>", "<C-w>l")
+local set = vim.keymap.set
 
-vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<cr>")
-vim.keymap.set("n", "<leader>k", "<cmd>cp<cr>")
-vim.keymap.set("n", "<leader>j", "<cmd>cn<cr>")
-vim.keymap.set("n", "<leader>x", "<cmd>copen<cr>")
-vim.keymap.set("n", "<leader>X", "<cmd>cclose<cr>")
+set("n", "<M-h>", "<C-w>h")
+set("n", "<M-k>", "<C-w>k")
+set("n", "<M-j>", "<C-w>j")
+set("n", "<M-l>", "<C-w>l")
+
+set("n", "<Esc>", "<cmd>nohlsearch<cr>")
+set("n", "<leader>k", "<cmd>cp<cr>")
+set("n", "<leader>j", "<cmd>cn<cr>")
+set("n", "<leader>x", "<cmd>copen<cr>")
+set("n", "<leader>X", "<cmd>cclose<cr>")
+
+set("n", "<leader>a", "<cmd>AutoSession search<cr>")
+
+require("config.remap.snacks")
