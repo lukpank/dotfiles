@@ -7,6 +7,7 @@ if ok then
 	paq({
 		"EdenEast/nightfox.nvim",
 		"ellisonleao/gruvbox.nvim",
+		"rmagatti/auto-session",
 		"stevearc/conform.nvim",
 		"otavioschwanck/arrow.nvim",
 		"folke/flash.nvim",
@@ -56,3 +57,4 @@ load_plugin("multicursor-nvim", "plugins.multicursor")
 load_plugin("oil", "plugins.oil")
 load_plugin("snacks", "plugins.snacks")
 load_plugin("treesitter", "plugins.treesitter")
+load_plugin("auto-session", "plugins.auto-session")
