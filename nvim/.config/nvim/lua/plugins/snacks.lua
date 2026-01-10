@@ -11,7 +11,7 @@ end
 
 local set = vim.keymap.set
 
-set("n", "<leader>e", function()
+set("n", "<leader>ea", function()
 	Snacks.explorer()
 end, { desc = "File Explorer" })
 
