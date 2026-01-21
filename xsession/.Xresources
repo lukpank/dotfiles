@@ -58,31 +58,31 @@ XTerm.vt100.color15:        #ECEFF4
 
 st.font: FiraCode Nerd Font:size=10
 
-! terrafox colors from https://github.com/edeneast/nightfox.nvim/raw/main/extra/terafox/alacritty.toml
+! kanagawa wave colors from https://github.com/rebelot/kanagawa.nvim/blob/master/extras/alacritty/kanagawa_wave.toml
 ! dayfox colors from https://github.com/edeneast/nightfox.nvim/raw/main/extra/dayfox/alacritty.toml
 
 #ifdef THEME_DARK
 st.lightmode: 0
-st.background: #152528
-st.foreground: #e6eaea
+st.background: #1f1f28
+st.foreground: #dcd7ba
 st.cursorColor: #cbd9d8
 st.reverse-cursor: #e6eaea
-st.color0: #2f3239
-st.color1: #e85c51
-st.color2: #7aa4a1
-st.color3: #fda47f
-st.color4: #5a93aa
-st.color5: #ad5c7c
-st.color6: #a1cdd8
-st.color7: #ebebeb
-st.color8: #4e5157
-st.color9: #eb746b
-st.color10: #8eb2af
-st.color11: #fdb292
-st.color12: #73a3b7
-st.color13: #b97490
-st.color14: #afd4de
-st.color15: #eeeeee
+st.color0: #090618
+st.color1: #c34043
+st.color2: #76946a
+st.color3: #c0a36e
+st.color4: #7e9cd8
+st.color5: #957fb8
+st.color6: #6a9589
+st.color7: #c8c093
+st.color8: #727169
+st.color9: #e82424
+st.color10: #98bb6c
+st.color11: #e6c384
+st.color12: #7fb4ca
+st.color13: #938aa9
+st.color14: #7aa89f
+st.color15: #dcd7ba
 #else
 st.lightmode: 1
 st.background: #f6f2ee
