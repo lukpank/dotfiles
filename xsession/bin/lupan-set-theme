@@ -30,7 +30,7 @@ if [ -n "$XRES" ]; then
     elif [ "$THEME" = light ]; then
         sed -i 's/^#define THEME_DARK/#undef THEME_DARK/' "$XRES"
     fi
-    xrdb -merge "$XRES"
+    xrdb -merge "$XRES" -DHOME="$HOME"
     pkill -USR1 '^st$'
 fi
 

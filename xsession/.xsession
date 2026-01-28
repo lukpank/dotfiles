@@ -8,7 +8,7 @@ xset b off
 xrandr --auto
 xrandr --output DP-0 --left-of DP-2 --primary
 xrandr --output HDMI-0 --left-of DP-0
-xrdb -merge ~/.Xresources
+xrdb -merge ~/.Xresources -DHOME="$HOME"
 setxkbmap pl -option ctrl:nocaps
 
 if [ -x  ~/.fehbg ]; then
