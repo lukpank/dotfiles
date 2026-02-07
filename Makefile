@@ -31,7 +31,7 @@ st:
 	cd st && \
 		git remote add lupan.pl https://gitea.lupan.pl/lupan/st.git && \
 		git fetch lupan.pl && \
-		git checkout -b patched-4 --track lupan.pl/patched-4
+		git checkout -b patched-5 --track lupan.pl/patched-5
 
 build-st:
 	make -C st

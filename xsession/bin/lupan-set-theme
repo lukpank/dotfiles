@@ -11,10 +11,10 @@ if [ "$THEME" = "toggle" ]; then
 fi
 
 if [ "$THEME" = dark ]; then
-    GTK_THEME=Materia-dark
+    GTK_THEME=Arc-Dark
     rm -f ~/.lightmode
 elif [ "$THEME" = light ]; then
-    GTK_THEME=Materia-light
+    GTK_THEME=Arc-Light
     touch ~/.lightmode
 else
     echo "error: unknown theme: should be either dark, light or toggle" >&2

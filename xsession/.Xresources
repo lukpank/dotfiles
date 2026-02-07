@@ -56,7 +56,7 @@ XTerm.vt100.color14:        #8FBCBB
 XTerm.vt100.color7:         #E5E9F0
 XTerm.vt100.color15:        #ECEFF4
 
-st.font: FiraCode Nerd Font:size=10
+st.font: HurmitNerdFont:size=16
 
 ! kanagawa wave colors from https://github.com/rebelot/kanagawa.nvim/blob/master/extras/alacritty/kanagawa_wave.toml
 ! dayfox colors from https://github.com/edeneast/nightfox.nvim/raw/main/extra/dayfox/alacritty.toml

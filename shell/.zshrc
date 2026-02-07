@@ -1,6 +1,5 @@
 # Install zap:
-# % cd ~/.local/share
-# % git clone https://github.com/zap-zsh/zap.git --branch=release-v1
+# % git clone https://github.com/zap-zsh/zap.git --branch=release-v1 ~/.local/share/zap
 
 export FZF_DEFAULT_OPTS='--color=bg+:#808080'
 zstyle ':fzf-tab:*' fzf-flags $FZF_DEFAULT_OPTS

@@ -28,7 +28,7 @@ xsettingsd &
 
 xsetroot -cursor_name left_ptr
 
-picom -b -I 1 -O 1 -i 1 -e 1 --no-fading-openclose || compton -b --no-fading-openclose
+picom -b -I 1 -O 1 -i 1 -e 1 --no-fading-openclose --backend glx || compton -b --no-fading-openclose
 
 if which dwm > /dev/null; then
     lupan-clock &
