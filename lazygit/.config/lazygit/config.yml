@@ -7,3 +7,7 @@ os:
 
 gui:
   nerdFontsVersion: "3"
+
+  theme:
+    selectedLineBgColor:
+      - reverse

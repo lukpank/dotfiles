@@ -15,10 +15,6 @@ set("n", "<leader>ea", function()
 	Snacks.explorer()
 end, { desc = "File Explorer" })
 
-set("n", "<leader>ga", function()
-	Snacks.lazygit()
-end, { desc = "Lazygit" })
-
 set("n", "<leader>gh", function()
 	Snacks.picker.git_diff()
 end, { desc = "Git Diff (Hunks)" })

@@ -11,3 +11,5 @@ vim.opt.title = true
 vim.opt.timeout = false
 
 vim.o.undofile = true
+
+vim.cmd([[autocmd TermOpen * startinsert]]);
