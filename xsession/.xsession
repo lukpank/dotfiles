@@ -28,15 +28,16 @@ xsettingsd &
 
 xsetroot -cursor_name left_ptr
 
-picom -b -I 1 -O 1 -i 1 -e 1 --no-fading-openclose --backend glx || compton -b --no-fading-openclose
-
-if which dwm > /dev/null; then
-    lupan-clock &
-    exec dwm
-fi
+picom -b -I 1 -O 1 -e 1 --no-fading-openclose --backend glx || compton -b --no-fading-openclose
 
 if which awesome > /dev/null; then
     exec awesome
+fi
+
+if which dwm > /dev/null; then
+    dunst &
+    lupan-clock &
+    exec dwm
 fi
 
 if which dk > /dev/null; then
