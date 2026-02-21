@@ -5,7 +5,7 @@ local dpi                      = xresources.apply_dpi
 
 local theme                    = {}
 
-theme.font                     = "Fira Code Nerd Font 10"
+theme.font                     = "HurmitNerdFont 10"
 theme.tasklist_disable_icon    = true
 theme.wibar_height             = 30
 
