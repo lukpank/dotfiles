@@ -13,3 +13,9 @@ vim.opt.timeout = false
 vim.o.undofile = true
 
 vim.cmd([[autocmd TermOpen * startinsert]]);
+
+vim.filetype.add({
+	extension = {
+		["kitty-session"] = 'kitty',
+	},
+})
