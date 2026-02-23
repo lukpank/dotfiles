@@ -46,9 +46,9 @@ fi
 
 XSET=$(readlink -e ~/.config/xsettingsd/xsettingsd.conf)
 if [ "$THEME" = dark ]; then
-    kitten themes --reload-in=all Kanagawa
+    kitten themes --reload-in=all 'Flexoki (Dark)'
 elif [ "$THEME" = light ]; then
-    kitten themes --reload-in=all Dayfox
+    kitten themes --reload-in=all 'Flexoki (Light)'
 fi
 
 # GTK
