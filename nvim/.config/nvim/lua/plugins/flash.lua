@@ -13,7 +13,7 @@ if ok then
 
 	local set = vim.keymap.set
 
-	set({ "n", "x", "o" }, "\\", function()
+	set({ "n", "x", "o" }, "<leader><space>", function()
 		require("flash").jump()
 	end, { desc = "Flash" })
 	set({ "n", "x", "o" }, "=", function()

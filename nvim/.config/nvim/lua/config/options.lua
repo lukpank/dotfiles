@@ -8,6 +8,9 @@ vim.opt.relativenumber = true
 vim.opt.signcolumn = "yes"
 vim.opt.title = true
 
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+
 vim.opt.timeout = false
 
 vim.o.undofile = true
