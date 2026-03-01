@@ -3,7 +3,7 @@ vim.pack.add({ "https://github.com/folke/snacks.nvim" })
 local ok, snacks = pcall(require, "snacks")
 if ok then
 	snacks.setup({
-		picker = { enabled = true },
+		picker = { enabled = false },
 	})
 else
 	print("plugin snacks missing")
@@ -15,45 +15,17 @@ set("n", "<leader>ea", function()
 	Snacks.explorer()
 end, { desc = "File Explorer" })
 
-set("n", "<leader>gh", function()
-	Snacks.picker.git_diff()
-end, { desc = "Git Diff (Hunks)" })
-
 set("n", "<leader>gl", function()
 	Snacks.picker.git_log_line()
 end, { desc = "Git Log Line" })
-
-set("n", "<leader>gL", function()
-	Snacks.picker.git_log()
-end, { desc = "Git Log" })
-
-set("n", "<leader>gr", function()
-	Snacks.lazygit.log_file()
-end, { desc = "Git Log File (reflog)" })
-
-set({ "n", "v" }, "<leader>gw", function()
-	Snacks.picker.grep_word()
-end, { desc = "Grep Visual Selection or Word" })
 
 set({ "n", "v" }, "<leader>gx", function()
 	Snacks.gitbrowse()
 end, { desc = "Git Browse" })
 
-set("n", "<leader>xr", function()
-	Snacks.picker.recent()
-end, { desc = "Recent files" })
-
 set("n", "<leader>xR", function()
 	Snacks.picker.resume()
 end, { desc = "Resume" })
-
-set("n", "<leader>U", function()
-	Snacks.picker.undo()
-end, { desc = "Undo History" })
-
-set("n", "<leader>xC", function()
-	Snacks.picker.colorschemes()
-end, { desc = "Colorschemes" })
 
 set("n", "<leader>n", function()
 	Snacks.notifier.show_history()
@@ -78,12 +50,6 @@ end, { desc = "Toggle Scratch Buffer" })
 set("n", "<leader>x.", function()
 	Snacks.scratch.select()
 end, { desc = "Select Scratch Buffer" })
-
--- LSP
-
-set("n", "gD", function()
-	Snacks.picker.lsp_declarations()
-end, { desc = "Goto Declaration" })
 
 -- Terminal
 
