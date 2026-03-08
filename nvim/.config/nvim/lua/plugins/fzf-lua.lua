@@ -30,7 +30,7 @@ if ok then
 	set("n", "<leader>cf", fzf.complete_file, { desc = "FzfLua complete file" })
 	set("n", "<leader>cF", fzf.complete_path, { desc = "FzfLua complete path" })
 	set("n", "<leader>ch", fzf.command_history, { desc = "FzfLua command history" })
-	set("n", "<leader>cH", fzf.highlights, { desc = "FzfLua highlights" })
+	set("n", "<leader>cH", fzf.highlights, { desc = "FzfLua color highlights" })
 	set("n", "<leader>cl", fzf.complete_line, { desc = "FzfLua complete line" })
 	set("n", "<leader>co", fzf.nvim_options, { desc = "FzfLua nvim options" })
 	set("n", "<leader>cr", fzf.profiles, { desc = "FzfLua fzf profiles" })
