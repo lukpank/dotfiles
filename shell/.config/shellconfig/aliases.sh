@@ -1,4 +1,5 @@
 alias v=nvim
+alias k=kak
 alias ll='ls -l'
 alias tl='tmux list-sessions'
 alias rgh='rg -.'
