@@ -10,8 +10,8 @@
 
 export LANG=pl_PL.UTF-8
 
-export EDITOR=nvim
-export VISUAL=nvim
+export EDITOR=kak
+export VISUAL=kak
 
 # if running bash
 if [ -n "$BASH_VERSION" ]; then
