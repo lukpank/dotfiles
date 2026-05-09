@@ -4,6 +4,7 @@ shell/.config/zsh/plugins/zsh-syntax-highlighting
 shell/.config/zsh/plugins/zsh-vi-mode
 qtile/.config/qtile/theme.txt
 lupan-clock/lupan-clock
+lupan-clock/stdout-clock
 lupan-wm/target
 *~
 __pycache__
