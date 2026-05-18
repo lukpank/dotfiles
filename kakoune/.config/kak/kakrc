@@ -205,5 +205,6 @@ bundle 'peneira' 'https://github.com/gustavo-hms/peneira' %{
     map global -docstring 'Files' peneira-mode 'f' ': peneira-files<ret>'
     map global -docstring 'Files' peneira-mode 'F' ': peneira-local-files<ret>'
     map global -docstring 'Lines' peneira-mode 'l' ': peneira-lines<ret>'
+    map global -docstring 'Symbols' peneira-mode 's' ': peneira-symbols<ret>'
     map global -docstring 'Recent files' peneira-mode 'r' ': peneira-recent-files<ret>'
 }
