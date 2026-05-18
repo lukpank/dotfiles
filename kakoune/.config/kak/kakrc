@@ -15,14 +15,6 @@ nop %sh{
 	[ -e "$kak_config/autoload/stdlib" ] || ln -s "$kak_runtime/autoload" "$kak_config/autoload/stdlib"
 }
 
-colorscheme %sh{
-	if [ -e ~/.lightmode ]; then
-		echo four-colors-light
-	else
-		echo four-colors-dark
-	fi
-}
-
 declare-user-mode file-mode
 declare-user-mode options-mode
 
@@ -207,4 +199,14 @@ bundle 'peneira' 'https://github.com/gustavo-hms/peneira' %{
     map global -docstring 'Lines' peneira-mode 'l' ': peneira-lines<ret>'
     map global -docstring 'Symbols' peneira-mode 's' ': peneira-symbols<ret>'
     map global -docstring 'Recent files' peneira-mode 'r' ': peneira-recent-files<ret>'
+}
+
+# LOCAL
+
+colorscheme %sh{
+	if [ -e ~/.lightmode ]; then
+		echo four-colors-light
+	else
+		echo four-colors-dark
+	fi
 }

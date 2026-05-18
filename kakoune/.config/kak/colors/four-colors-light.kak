@@ -66,12 +66,14 @@ evaluate-commands %sh{
         set-face global Error $pink2
         set-face global DiagnosticError default,default,$pink2+c
         set-face global DiagnosticWarning default,default,$yellow2+c
+        set-face global DiagnosticInfo default,default,$green2+c
+        set-face global DiagnosticHint default,default,$blue2+c
         set-face global StatusLine $fg,$bgmenu
         set-face global StatusLineMode $green2
         set-face global StatusLineInfo $yellow2
         set-face global StatusLineValue $blue2
         set-face global StatusCursor $bg,$green1
-        set-face global Prompt $blue3
+        set-face global Prompt $green2
         set-face global BufferPadding $bg,$bg
 
         # Built-in highlighter faces
