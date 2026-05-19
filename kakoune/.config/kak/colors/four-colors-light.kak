@@ -79,7 +79,7 @@ evaluate-commands %sh{
         # Built-in highlighter faces
 
         set-face global LineNumbers $blue3
-        set-face global LineNumberCursor $blue3
+        set-face global LineNumberCursor $green2
         set-face global LineNumbersWrapped $bg,$bg
         set-face global MatchingChar $yellow1
         set-face global Whitespace $gray
