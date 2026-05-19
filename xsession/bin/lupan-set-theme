@@ -46,9 +46,9 @@ fi
 
 XSET=$(readlink -e ~/.config/xsettingsd/xsettingsd.conf)
 if [ "$THEME" = dark ]; then
-    kitten themes --reload-in=all 'lupanbones-dark'
+    kitten themes --reload-in=all 'five-colors-dark'
 elif [ "$THEME" = light ]; then
-    kitten themes --reload-in=all 'lupanbones-light'
+    kitten themes --reload-in=all 'five-colors-light'
 fi
 
 # GTK
