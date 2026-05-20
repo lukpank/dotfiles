@@ -321,3 +321,5 @@ binds {
 
     Mod+Shift+P { power-off-monitors; }
 }
+
+include "dark.kdl"

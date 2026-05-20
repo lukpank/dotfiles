@@ -44,7 +44,6 @@ if [ -f "$ATOML" ]; then
     sed -i "s#^import =.*#import = [\"~/.config/alacritty/$THEME.toml\"]#" "$ATOML"
 fi
 
-XSET=$(readlink -e ~/.config/xsettingsd/xsettingsd.conf)
 if [ "$THEME" = dark ]; then
     kitten themes --reload-in=all 'five-colors-dark'
 elif [ "$THEME" = light ]; then
@@ -52,10 +51,17 @@ elif [ "$THEME" = light ]; then
 fi
 
 # GTK
+XSET=$(readlink -e ~/.config/xsettingsd/xsettingsd.conf)
 if [ -n "$XSET" ]; then
     sed -i -E "s#(Net/ThemeName) .*#\\1 \"${GTK_THEME}\"#" "$XSET"
     pkill -HUP -x xsettingsd
     gsettings set org.gnome.desktop.interface gtk-theme "${GTK_THEME}"
+fi
+
+# niri
+NIRI=$(readlink -e ~/.config/niri/config.kdl)
+if [ -n "$NIRI" ]; then
+    sed -i -E "s%^(include) \"(dark|light).kdl\".*%\\1 \"${THEME}.kdl\"%" "$NIRI"
 fi
 
 # waybar
