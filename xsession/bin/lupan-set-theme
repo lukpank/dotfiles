@@ -69,3 +69,7 @@ WCSS=$(readlink -e ~/.config/waybar/style.css)
 if [ -f "$WCSS" ]; then
     sed -i -E "s#file:///.*/(light|dark)[.]css#file://$HOME/.config/waybar/$THEME.css#" "$WCSS"
 fi
+
+for session in $(kak -l); do
+    echo set-dark-or-light-colorscheme | kak -p $session
+done
