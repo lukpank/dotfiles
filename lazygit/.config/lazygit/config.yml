@@ -1,9 +1,9 @@
 os:
-  edit: 'nvim {{filename}}'
-  editAtLine: 'nvim +{{line}} {{filename}}'
-  editAtLineAndWait: 'nvim +{{line}} {{filename}}'
+  edit: 'kak {{filename}}'
+  editAtLine: 'kak +{{line}} {{filename}}'
+  editAtLineAndWait: 'kak +{{line}} {{filename}}'
   editInTerminal: true
-  openDirInEditor: 'nvim {{dir}}'
+  openDirInEditor: 'kak -e "nnn-open {{dir}}"'
 
 gui:
   nerdFontsVersion: "3"
