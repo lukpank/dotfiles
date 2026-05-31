@@ -44,10 +44,17 @@ if [ -f "$ATOML" ]; then
     sed -i "s#^import =.*#import = [\"~/.config/alacritty/$THEME.toml\"]#" "$ATOML"
 fi
 
+# Kitty
 if [ "$THEME" = dark ]; then
     kitten themes --reload-in=all 'five-colors-dark'
 elif [ "$THEME" = light ]; then
     kitten themes --reload-in=all 'five-colors-light'
+fi
+
+# Foot
+FOOT=$(readlink -e ~/.config/foot/foot.ini)
+if [ -n "$FOOT" ]; then
+    sed -i "s/^initial-color-theme .*/initial-color-theme = $THEME/" "$FOOT"
 fi
 
 # GTK
