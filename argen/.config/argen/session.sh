@@ -9,7 +9,7 @@ if argenctl context list | grep "^${id}\$"; then
 fi
 argenctl context new "$id"
 
-first=$(argenctl output list --json | jq -r '.[0].id')
+first=$(argenctl output list --json | jq -r 'min_by(80000 * .y + .x).id')
 length=$(argenctl output list --json | jq -r 'length')
 for n in $(seq $length); do
     current=$(argenctl output list --json | jq -r '.[] | select(.focused).id')
