@@ -1,31 +1,33 @@
-# https://github.com/alacritty/alacritty-theme/blob/master/themes/nordic.toml
-
-# Colors (Nordic)
+# Colors (five-colors dark)
 
 [colors.primary]
-background = '#242933'
-foreground = '#BBBDAF'
+foreground           = '#a29e98'
+background           = '#272117'
 
 [colors.normal]
-black = '#191C1D'
-red = '#BD6062'
-green = '#A3D6A9'
-yellow = '#F0DFAF'
-blue = '#8FB4D8'
-magenta = '#C7A9D9'
-cyan = '#B6D7A8'
-white = '#BDC5BD'
+black = '#85919b'
+red = '#c37583'
+green = '#44a386'
+yellow = '#af8842'
+blue = '#5396c7'
+magenta = '#a57cba'
+cyan = '#2da0ad'
+white = '#b0bcc7'
 
 [colors.bright]
-black = '#727C7C'
-red = '#D18FAF'
-green = '#B7CEB0'
-yellow = '#BCBCBC'
-blue = '#E0CF9F'
-magenta = '#C7A9D9'
-cyan = '#BBDA97'
-white = '#BDC5BD'
+black = '#85919b'
+red = '#f2a0ae'
+green = '#73d0b1'
+yellow = '#dcb46e'
+blue = '#7fc3f5'
+magenta = '#d2a8e8'
+cyan = '#62cdda'
+white = '#a29e98'
+
+[colors.cursor]
+cursor = '#73d0b1'
+text = '#272117'
 
 [colors.selection]
-text = '#000000'
-background = '#F0DFAF'
+background = '#276c9a'
+text = '#272117'
