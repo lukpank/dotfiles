@@ -1,0 +1,20 @@
+{
+  "modules-left": [
+    "ext/workspaces",
+    "dwl/window"
+  ],
+  "modules-right": [
+      "tray",
+      "clock"
+  ],
+  "ext/workspaces": {
+    "format": "{icon}",
+    "ignore-hidden": true,
+    "on-click": "activate",
+    "on-click-right": "deactivate",
+    "sort-by-id": true
+  },
+  "dwl/window": {
+    "format": "[{layout}] {title}"
+  }
+}
