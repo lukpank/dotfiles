@@ -7,6 +7,8 @@ hook global WinCreate .* %{
     add-highlighter window/number-lines number-lines -relative -hlcursor
 }
 
+hook global BufCreate .*\.templ %{ set buffer filetype templ }
+
 # LOCAL
 
 nop %sh{
