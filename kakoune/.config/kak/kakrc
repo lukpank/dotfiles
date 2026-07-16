@@ -8,6 +8,7 @@ hook global WinCreate .* %{
 }
 
 hook global BufCreate .*\.templ %{ set buffer filetype templ }
+hook global BufCreate .*\.html.tmpl %{ set buffer filetype gotmpl }
 
 # LOCAL
 
