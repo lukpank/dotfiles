@@ -38,6 +38,8 @@ map global -docstring 'Grep previous match' file-mode 'p' ': grep-prev-match<ret
 map global -docstring 'Grep current file' file-mode 'l' ':grep-file '
 map global -docstring 'Grep current file' file-mode 'L' ': grep-file %val{selection}<ret>'
 map global -docstring 'Delete buffer' file-mode 'x' ': delete-buffer '
+map global -docstring 'REPL send selection' file-mode 'u' ': repl-send-text<ret>'
+map global -docstring 'REPL send paragraph' file-mode 'U' ': repl-send-paragraph<ret>'
 
 declare-user-mode git-mode
 map global -docstring 'Git' user 'g' ': enter-user-mode git-mode<ret>'
@@ -125,6 +127,10 @@ define-command -override -params 1 nnn-open %{
 
 define-command -override open-create-in-dir %{
     execute-keys ': edit ' %sh{dirname "$kak_buffile"}/
+}
+
+define-command -override repl-send-paragraph %{
+    execute-keys -draft '<a-i>p: repl-send-text<ret>'
 }
 
 define-command git-log-show-current-commit %{
