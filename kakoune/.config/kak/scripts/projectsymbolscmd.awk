@@ -1,5 +1,5 @@
 BEGIN {
-    n = split(ENVIRON["kak_text"], a, "\u00a0")
+    n = split(ENVIRON["kak_text"], a, "·")
     line = a[3]
     if (n == 4 && line ~ /^[0-9]+/) {
         pat = a[1]
