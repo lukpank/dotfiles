@@ -1,0 +1,5 @@
+alias k=kak
+alias kc='kak -c "$(kak -l | fzf)"'
+alias kd='kak -s "$(printf %s $PWD | xargs basename)"'
+alias lg=lazygit
+alias z='cd $(fzf --walker dir --walker-root ~)'

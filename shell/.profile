@@ -38,6 +38,8 @@ fi
 export GOPATH=~/.cache/go
 export GOBIN=~/.local/bin
 
+export ENV=~/.ashrc
+
 # start X or Hyprland at login
 if [ -z "$DISPLAY" -a -z "$WAYLAND_DISPLAY" -a "$(tty)" = /dev/tty1 ]; then
     if which /usr/bin/sx > /dev/null; then
