@@ -122,7 +122,7 @@ define-command -override file-open-git %{
 }
 
 define-command -override file-open-fossil %{
-    prompt -menu -shell-script-candidates %{ fossil ls } 'File (git): ' %{ edit -- %val{text} }
+    prompt -menu -shell-script-candidates %{ fossil ls } 'File (fossil): ' %{ edit -- %val{text} }
 }
 
 define-command -override fossil-grep -params 1- %{
@@ -318,6 +318,8 @@ bundle kak-harpoon 'https://codeberg.org/raiguard/kak-harpoon' %{
 # TREE SITTER
 
 eval %sh{ kak-tree-sitter -dks --init $kak_session }
+
+map global -docstring 'Tree-sitter' user 't' ': enter-user-mode tree-sitter<ret>'
 
 define-command -override tree-sitter-user-after-highlighter %{
     add-highlighter -override buffer/show-matching show-matching
