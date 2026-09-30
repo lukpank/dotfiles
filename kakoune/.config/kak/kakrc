@@ -3,6 +3,10 @@
 set-option global startup_info_version 20260412
 set-option global ui_options terminal_assistant=none
 
+hook global ModuleLoaded wayland %{
+    set-option global termcmd 'foot sh -c'
+}
+
 hook global WinCreate .* %{
     add-highlighter window/number-lines number-lines -relative -hlcursor
 }
