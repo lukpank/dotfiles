@@ -1,11 +1,17 @@
 alias v=nvim
 alias k=kak
-alias kd='kak -s "$(basename $PWD)"'
-alias ll='ls -l'
+alias kc='kak -c "$(kak -l | kff)"'
+alias kf='fd -t f | kff | xargs kd'
+alias kh='fd -H -t f | kff | xargs kd'
+alias ll='ls -l --color=auto'
+alias ls='ls --color=auto'
 alias tl='tmux list-sessions'
 alias rgh='rg -.'
 alias fdh='fd -H'
 alias lg=lazygit
+alias z='cd $(fd -t d --one-file-system . ~ | kff)'
+
+eval $(dircolors)
 
 if alias st > /dev/null; then
 	alias gst='_vcs status'
@@ -13,17 +19,6 @@ if alias st > /dev/null; then
 fi
 if alias r > /dev/null; then
 	unalias r
-fi
-
-if which eza > /dev/null; then
-	alias ls='eza --icons'
-	alias tree='eza --tree --icons'
-elif which exa > /dev/null; then
-	alias ls='exa --icons'
-	alias tree='exa --tree --icons'
-else
-	eval $(dircolors)
-	alias ls='ls --color=auto'
 fi
 
 alias nocaps='setxkbmap pl -option ctrl:nocaps'
@@ -36,12 +31,6 @@ a4i() {
 	if [ -n "$NAME" ]; then
 		a4 -a "$NAME"
 	fi
-}
-
-kc() {
-    local Q="${@:-}"
-    local NAME=$(kak -l | fzy -q "$Q")
-    [ -n "$NAME" ] && kak -c "$NAME"
 }
 
 tn() {
