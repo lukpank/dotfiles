@@ -8,7 +8,7 @@ hook global ModuleLoaded wayland %{
 }
 
 hook global WinCreate .* %{
-    add-highlighter window/number-lines number-lines -relative -hlcursor
+    add-highlighter window/number-lines number-lines -relative -hlcursor -min-digits 3
 }
 
 hook global BufCreate .*\.templ %{ set buffer filetype templ }
