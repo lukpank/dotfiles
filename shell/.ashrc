@@ -1,5 +1,7 @@
 alias k=kak
-alias kc='kak -c "$(kak -l | fzf)"'
-alias kd='kak -s "$(printf %s $PWD | xargs basename)"'
+alias kc='kak -c "$(kak -l | kff)"'
+alias kf='fd -t f | kff | xargs kd'
+alias kh='fd -H -t f | kff | xargs kd'
 alias lg=lazygit
-alias z='cd $(fzf --walker dir --walker-root ~)'
+alias ls='ls --color=auto'
+alias z='cd $(fd -t d --one-file-system . ~ | kff)'
