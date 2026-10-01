@@ -3,6 +3,7 @@
 #if HEIGHT >= 2160
 Xft.dpi: 160
 Xcursor.size: 48
+Xcursor.theme: Vanilla-DMZ
 polybar.height: 40
 #else
 Xft.dpi: 107
