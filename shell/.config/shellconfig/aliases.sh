@@ -1,5 +1,6 @@
 alias v=nvim
 alias k=kak
+alias hs='history $HISTSIZE | rg'
 alias kc='kak -c "$(kak -l | kff)"'
 alias kf='fd -t f | kff | xargs kd'
 alias kh='fd -H -t f | kff | xargs kd'
@@ -12,14 +13,6 @@ alias lg=lazygit
 alias z='cd $(fd -t d --one-file-system . ~ | kff)'
 
 eval $(dircolors)
-
-if alias st > /dev/null; then
-	alias gst='_vcs status'
-	unalias st
-fi
-if alias r > /dev/null; then
-	unalias r
-fi
 
 alias nocaps='setxkbmap pl -option ctrl:nocaps'
 alias fixdp='xrandr --output DP-0 --right-of DP-2'
