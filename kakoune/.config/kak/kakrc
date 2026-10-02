@@ -77,6 +77,8 @@ map global -docstring 'Options' user 'o' ': enter-user-mode options-mode<ret>'
 
 map global -docstring 'Five Dark mode' options-mode 'd' ': colorscheme five-colors-dark<ret>'
 map global -docstring 'Five Light mode' options-mode 'l' ': colorscheme five-colors-light<ret>'
+map global -docstring 'Fifteen Dark mode' options-mode 'D' ': colorscheme fifteen-colors-dark<ret>'
+map global -docstring 'Fifteen Light mode' options-mode 'L' ': colorscheme fifteen-colors-light<ret>'
 
 declare-user-mode make-mode
 map global -docstring 'Make' user 'k' ': enter-user-mode make-mode<ret>'
