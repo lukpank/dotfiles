@@ -8,6 +8,7 @@ xset b off
 xrandr --auto
 xrandr --output DP-0 --left-of DP-2 --primary
 xrandr --output HDMI-0 --left-of DP-0
+xrandr --output HDMI-A-0 --mode 3840x2160 --right-of eDP --auto
 xrdb -merge ~/.Xresources -DHOME="$HOME"
 setxkbmap pl -option ctrl:nocaps
 
