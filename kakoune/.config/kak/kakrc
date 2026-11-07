@@ -257,6 +257,14 @@ map global object D '<a-semicolon>lsp-diagnostic-object error<ret>' -docstring '
 
 map global lsp p '<esc>: lsp-find-error --previous error<ret>'   -docstring 'find previous error'
 
+hook global BufSetOption filetype=c3 %{
+    set-option buffer lsp_servers %{
+        [c3lsp]
+        root_globs = ["project.json", ".git", ".hg"]
+        settings_section = "c3lsp"
+    }
+}
+
 # BUNDLE
 
 source "%val{config}/bundle/kak-bundle/rc/kak-bundle.kak"
