@@ -233,6 +233,22 @@ hook global BufSetOption filetype=go %{
     }
 }
 
+# C3
+
+define-command -override c3-indent-on-new-line %[
+    try %[ execute-keys -draft kxs\{$<ret> j<a-gt> ]
+    try %[ execute-keys -draft kgh<a-i><space>y jghP ]
+]
+
+define-command -override c3-unindent %[
+    try %[ execute-keys -draft xs^\s*\}<ret> <lt> ]
+]
+
+hook global WinSetOption filetype=c3 %[
+    hook window InsertChar \n -group c3-indent c3-indent-on-new-line
+    hook window InsertChar \} -group c3-indent c3-unindent
+]
+
 # LSP
 
 eval %sh{kak-lsp}
@@ -259,9 +275,9 @@ map global lsp p '<esc>: lsp-find-error --previous error<ret>'   -docstring 'fin
 
 hook global BufSetOption filetype=c3 %{
     set-option buffer lsp_servers %{
-        [c3lsp]
+        [c3_ls]
         root_globs = ["project.json", ".git", ".hg"]
-        settings_section = "c3lsp"
+        settings_section = "c3_ls"
     }
 }
 
