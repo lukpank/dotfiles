@@ -10,7 +10,7 @@ Xft.dpi: 107
 polybar.height: 30
 #endif
 
-emacs.font: Iosevka Fixed Slab-12
+emacs.font: HurmitNerdFont:size=25
 emacs.cursorBlink: false
 emacs.scrollBarWidth: 20
 emacs.background: #424242
