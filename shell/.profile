@@ -44,6 +44,10 @@ export ENV=~/.ashrc
 
 # start X or Hyprland at login
 if [ -z "$DISPLAY" -a -z "$WAYLAND_DISPLAY" -a "$(tty)" = /dev/tty1 ]; then
+    if which emacs && [ -e ~/.emacs.d/init.el ]; then
+       emacs --daemon
+    fi
+
     if which /usr/bin/sx > /dev/null; then
         exec /usr/bin/sx ~/.xinitrc
     elif which /usr/bin/startx > /dev/null; then
