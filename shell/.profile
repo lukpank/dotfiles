@@ -10,8 +10,8 @@
 
 export LANG=pl_PL.UTF-8
 
-export EDITOR=kak
-export VISUAL=kak
+export EDITOR='emacsclient -nw -a kak'
+export VISUAL='emacsclient -nw -a kak'
 
 export BAT_THEME='Catppuccin Frappe'
 export XDG_RUNTIME_DIR="$HOME/local/run"

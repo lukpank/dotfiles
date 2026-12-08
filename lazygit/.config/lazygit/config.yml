@@ -1,9 +1,9 @@
 os:
-  edit: 'kak {{filename}}'
-  editAtLine: 'kak +{{line}} {{filename}}'
-  editAtLineAndWait: 'kak +{{line}} {{filename}}'
+  edit: 'TERM=st-256color emacsclient -nw -a kak {{filename}}'
+  editAtLine: 'TERM=st-256color emacsclient -nw -a kak +{{line}} {{filename}}'
+  editAtLineAndWait: 'TERM=st-256color emacsclient -nw -a kak +{{line}} {{filename}}'
   editInTerminal: true
-  openDirInEditor: 'kak -e "nnn-open {{dir}}"'
+  openDirInEditor: 'TERM=st-256color emacsclient -nw -a emacs {{dir}}"'
 
 gui:
   nerdFontsVersion: "3"

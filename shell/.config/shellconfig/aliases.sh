@@ -1,5 +1,17 @@
 alias v=nvim
 alias k=kak
+if [ "$TERM" = xterm-256color ]; then
+    # hack for emacsclient in alacritty
+    alias emw='TERM=st-256color emacsclient -r -a kak'
+    alias emn='TERM=st-256color emacsclient -r -n -a kak'
+    alias emt='TERM=st-256color emacsclient -nw -a kak'
+    export EDITOR='TERM=st-256color emacsclient -nw -a kak'
+    export VISUAL='TERM=st-256color emacsclient -nw -a kak'
+else
+    alias emw='emacsclient -r -a kak'
+    alias emn='emacsclient -r -n -a kak'
+    alias emt='emacsclient -r -nw -a kak'
+fi
 alias hs='history $HISTSIZE | rg'
 alias kc='kak -c "$(kak -l | kff)"'
 alias kf='fd -t f | kff | xargs kd'
