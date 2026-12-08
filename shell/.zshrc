@@ -15,7 +15,7 @@ plug "zap-zsh/fzf"
 plug "zsh-users/zsh-autosuggestions"
 plug "zsh-users/zsh-syntax-highlighting"
 plug "MichaelAquilina/zsh-you-should-use"
-plug "zsh-users/zsh-history-substring-search"
+plug "larkery/zsh-histdb"
 
 if which zoxide > /dev/null; then
     eval "$(zoxide init zsh)"
@@ -28,11 +28,6 @@ fi
 ZSH_HIGHLIGHT_STYLES[comment]=fg=blue
 HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_FOUND=bg=magenta,fg=black,bold
 HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_NOT_FOUND=bg=red,fg=black,bold
-
-bindkey '^[[A' history-substring-search-up
-bindkey '^[[B' history-substring-search-down
-bindkey -M vicmd 'k' history-substring-search-up
-bindkey -M vicmd 'j' history-substring-search-down
 
 # Prompt.
 
@@ -65,6 +60,27 @@ setopt hist_ignore_space
 setopt hist_reduce_blanks
 setopt inc_append_history
 setopt share_history
+
+autoload -Uz add-zsh-hook
+source "${XDG_DATA_HOME:-$HOME/.local/share}/zap/plugins/zsh-histdb/histdb-fzf.zsh"
+zvm_after_init_commands+=('bindkey "^r" _fzf_histdb_widget')
+bindkey -M vicmd "^[r" _fzf_histdb_widget
+bindkey -M viins "^[r" _fzf_histdb_widget
+
+_zsh_autosuggest_strategy_histdb_top() {
+    local query="
+        select commands.argv from history
+        left join commands on history.command_id = commands.rowid
+        left join places on history.place_id = places.rowid
+        where commands.argv LIKE '$(sql_escape $1)%'
+        group by commands.argv, places.dir
+        order by places.dir != '$(sql_escape $PWD)', count(*) desc
+        limit 1
+    "
+    suggestion=$(_histdb_query "$query")
+}
+
+ZSH_AUTOSUGGEST_STRATEGY=histdb_top
 
 # Convenience.
 
